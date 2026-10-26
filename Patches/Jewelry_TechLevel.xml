@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Jewelry ships as Spacer tech, so Progression: Education stops low-tech pawns using it.
+       Patching the abstract bases covers the amulet, ring and the small, large and grand charms. -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[@Name="IOJ_WornJewelryBase" or @Name="IOJ_CharmBase"]/techLevel</xpath>
+    <value>
+      <techLevel>Medieval</techLevel>
+    </value>
+  </Operation>
+</Patch>
